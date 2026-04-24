@@ -1,0 +1,156 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_6VssJ0v6zUQ" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">Cybersecurity Training Final</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="Cybersecurity_Training_Final_ORG">
+    <organization identifier="Cybersecurity_Training_Final_ORG">
+      <title>Cybersecurity Training Final</title>
+      <item identifier="Cybersecurity_Training_SCO" isvisible="true" identifierref="__6VssJ0v6zUQ_RES">
+        <title>Cybersecurity Training Final</title>
+        <adlcp:masteryscore>80</adlcp:masteryscore>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__6VssJ0v6zUQ_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/6Q22VAJV72G.png" />
+      <file href="story_content/5v3v6XwiFhs_44100_48_0.mp3" />
+      <file href="mobile/5W3BSfxPBTj_P_0_0_706_847.png" />
+      <file href="story_content/5XV2u8jPmNg_44100_48_0.mp3" />
+      <file href="story_content/5sQmWjGbBkd_44100_48_0.mp3" />
+      <file href="mobile/6LwJVx3e6SW.png" />
+      <file href="mobile/61cnY31fjK5.png" />
+      <file href="mobile/6n1dILCVvZl.png" />
+      <file href="story_content/6bguQKkv3WZ_44100_48_0.mp3" />
+      <file href="mobile/6gnSAfebg1y.jpg" />
+      <file href="story_content/6Gm6ZoV8qn7_44100_48_0.mp3" />
+      <file href="mobile/5vTaKRKozfd.jpg" />
+      <file href="story_content/6QuE3Xvd2zw_44100_48_0.mp3" />
+      <file href="mobile/5auGPNbOfue.jpg" />
+      <file href="story_content/6cRl0OOGTqh_44100_48_0.mp3" />
+      <file href="story_content/6jmvv1OwF6J_44100_48_0.mp3" />
+      <file href="story_content/5wTKhKLU4PG_44100_48_0.mp3" />
+      <file href="mobile/5hx10E5qn0e_P_0_0_575_847.png" />
+      <file href="story_content/643wHNUPHnj_44100_48_0.mp3" />
+      <file href="story_content/62puc2B0ZeD_44100_48_0.mp3" />
+      <file href="story_content/6eGRpck2VHI_44100_48_0.mp3" />
+      <file href="mobile/65E1qNGCabi_P_0_0_659_847.png" />
+      <file href="mobile/6rdpXFVTMqp_P_0_0_897_958.png" />
+      <file href="mobile/64BayZGnJi2_P_0_44_2048_1054.png" />
+      <file href="story_content/5iLU5f9YbQD_44100_48_0.mp3" />
+      <file href="mobile/6Bf6HhK8vUa_P_0_0_642_894.png" />
+      <file href="story_content/6QbUdrm6wmi_44100_48_0.mp3" />
+      <file href="mobile/5Y35SPoUp5W_X_P_0_0_574_978.png" />
+      <file href="story_content/5uKRM9CXg8n_44100_48_0.mp3" />
+      <file href="mobile/6bSkCjVhQ3S_X_P_0_0_689_1084.png" />
+      <file href="story_content/6iz2QaLd1sV_44100_48_0.mp3" />
+      <file href="mobile/6dfdGvEi5VS_P_0_0_695_1736.png" />
+      <file href="story_content/6Y8sb2lq12b_44100_48_0.mp3" />
+      <file href="story_content/69P1ho4dbjS_44100_48_0.mp3" />
+      <file href="story_content/6UWWuucLxfQ_44100_48_0.mp3" />
+      <file href="story_content/6VQkGktAYmI_44100_48_0.mp3" />
+      <file href="story_content/5i9zQqfOm0E_44100_48_0.mp3" />
+      <file href="story_content/5aNAnDyTj4U_44100_48_0.mp3" />
+      <file href="story_content/6X5GFmPncvn_44100_48_0.mp3" />
+      <file href="story_content/5xZqcG8ngRk_44100_48_0.mp3" />
+      <file href="mobile/6Bf6HhK8vUa_X_P_0_0_642_978.png" />
+      <file href="mobile/6O2fqAlJ3EQ.png" />
+      <file href="story_content/6al5McoEDBV_44100_48_0.mp3" />
+      <file href="story_content/6GWcHsFXXAd_44100_48_0.mp3" />
+      <file href="story_content/report.html" />
+      <file href="story_content/699fo7Nux3Y_44100_48_0.mp3" />
+      <file href="story_content/5jyjD1kxh4g_44100_48_0.mp3" />
+      <file href="mobile/6asqA41A52S_X_P_0_0_636_978.png" />
+      <file href="meta.xml" />
+      <file href="mobile/5kcTx1t9sW7.png" />
+      <file href="story_content/65nj1HxaeSY.png" />
+      <file href="story_content/triggers.js" />
+      <file href="story_content/user.js" />
+      <file href="story_content/external_files/Workplace Cybersecurity Employee Reference Guide.pdf" />
+      <file href="mobile/Shape6BWc43Zszvr.png" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5chvmz3FAFc.js" />
+      <file href="html5/data/js/5dnaXmdVuZo.js" />
+      <file href="html5/data/js/5tIyyr53EYe.js" />
+      <file href="html5/data/js/5xNDKo4BAmC.js" />
+      <file href="html5/data/js/5z0Vs4RAe6s.js" />
+      <file href="html5/data/js/5ZRDAYLEn9L.js" />
+      <file href="html5/data/js/61AwHEpY8ml.js" />
+      <file href="html5/data/js/69ST0AYWCtU.js" />
+      <file href="html5/data/js/6dgorntIN1P.js" />
+      <file href="html5/data/js/6JkIBbscyRD.js" />
+      <file href="html5/data/js/6kgXu5BWc8Y.js" />
+      <file href="html5/data/js/6lPlvNnnMtu.js" />
+      <file href="html5/data/js/6STTx1Zqdg9.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
